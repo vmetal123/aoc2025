@@ -1,0 +1,14 @@
+D:\Net\aoc2025\day1part2\bin\Debug\net10.0\day1part2.exe
+D:\Net\aoc2025\day1part2\bin\Debug\net10.0\day1part2.deps.json
+D:\Net\aoc2025\day1part2\bin\Debug\net10.0\day1part2.runtimeconfig.json
+D:\Net\aoc2025\day1part2\bin\Debug\net10.0\day1part2.dll
+D:\Net\aoc2025\day1part2\bin\Debug\net10.0\day1part2.pdb
+D:\Net\aoc2025\day1part2\obj\Debug\net10.0\day1part2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Net\aoc2025\day1part2\obj\Debug\net10.0\day1part2.AssemblyInfoInputs.cache
+D:\Net\aoc2025\day1part2\obj\Debug\net10.0\day1part2.AssemblyInfo.cs
+D:\Net\aoc2025\day1part2\obj\Debug\net10.0\day1part2.csproj.CoreCompileInputs.cache
+D:\Net\aoc2025\day1part2\obj\Debug\net10.0\day1part2.dll
+D:\Net\aoc2025\day1part2\obj\Debug\net10.0\refint\day1part2.dll
+D:\Net\aoc2025\day1part2\obj\Debug\net10.0\day1part2.pdb
+D:\Net\aoc2025\day1part2\obj\Debug\net10.0\day1part2.genruntimeconfig.cache
+D:\Net\aoc2025\day1part2\obj\Debug\net10.0\ref\day1part2.dll
